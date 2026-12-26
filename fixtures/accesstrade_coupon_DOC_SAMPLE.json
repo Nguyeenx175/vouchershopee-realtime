@@ -1,0 +1,52 @@
+{
+  "_note": "MAU LAY TU TAI LIEU, KHONG PHAI DU LIEU LIVE. Nguon: https://developers.accesstrade.vn/api-publisher-vietnamese/lay-thong-tin-vouchers-coupons-deals/tim-kiem-danh-sach-thong-tin-khuyen-mai.md (muc 'Lấy danh sách mã khuyến mại', GET /v1/offers_informations/coupon). Thay bang response that sau khi co API key.",
+  "data": {
+    "count": 7908,
+    "count_current_day_coupon": 7908,
+    "count_next_day_coupon": 0,
+    "data": [
+      {
+        "banner": [],
+        "campaign": "322",
+        "campaign_id": "4751584435713464237",
+        "campaign_name": "Shopee Việt Nam Smartlink cho tất cả thiết bị",
+        "categories": [
+          {
+            "category_name": "EC-29",
+            "category_name_show": "Other",
+            "category_no": ""
+          }
+        ],
+        "coin_cap": 0,
+        "coin_percentage": 0,
+        "content": "Sử dụng mã miễn phí vận chuyển cho đơn hàng bất kì từ 0Đ thỏa điều kiện ưu đãi khi mua hàng trên Shopee:\r\n- Giảm tối đa 20K cho đơn hàng giao đến Hà Nội và Hồ Chí Minh.\r\n- Giảm tối đa 40K cho đơn hàng giao đến các tỉnh/thành phố khác.\r\nChỉ áp dụng cho đơn hàng đầu tiên của khách hàng mới.\r\nÁp dụng khi đặt hàng bằng ứng dụng Shopee.\r\nHình thức thanh toán: Tất cả.\r\nKênh vận chuyển khả dụng: Hỏa Tốc, Nhanh.\r\nMã chỉ được hoàn theo quy định của Shopee.\r\nHạn sử dụng từ 00:00 02/10/2021 - 23:58 02/10/2021.\r\nMã ưu đãi áp dụng với một số sản phẩm thuộc phạm vi chương trình. \r\nSố lượt sử dụng có hạn, chương trình và mã có thể kết thúc khi hết lượt ưu đãi hoặc khi hết hạn ưu đãi, tùy điều kiện nào đến trước.",
+        "coupons": [
+          {
+            "coupon_code": "FSV-192996067098624",
+            "coupon_desc": "Đơn hàng đầu tiên"
+          }
+        ],
+        "ctime": "Sat, 02 Oct 2021 00:21:04 GMT",
+        "discount_percentage": 0,
+        "discount_value": 0,
+        "end_date": "Sat, 02 Oct 2021 23:58:00 GMT",
+        "id": "shopee-192996067098624",
+        "image": "https://content.accesstrade.vn/adv/1630740753_avatar_1630740753.gif",
+        "is_hot": "False",
+        "link": "https://shopee.vn/search?promotionId=192996067098624&signature=724443419ba6abaca74a7ded5fa99ddf837f858b26421c4ab39f4bc6b18d3d40&voucherCode=FSV-192996067098624&ref=sansandeals",
+        "max_value": 0,
+        "merchant": "shopee",
+        "min_spend": 0,
+        "name": "[SHOPEE]-Đơn hàng đầu tiên",
+        "percentage_used": 31,
+        "prod_link": "https://go.isclix.com/deep_link/4348611760548105593?url=https://shopee.vn/search?promotionId=192996067098624&signature=724443419ba6abaca74a7ded5fa99ddf837f858b26421c4ab39f4bc6b18d3d40&voucherCode=FSV-192996067098624&ref=sansandeals",
+        "register": 1,
+        "shop_id": null,
+        "start_date": "Sat, 02 Oct 2021 00:00:00 GMT",
+        "status": 1,
+        "time_left": "Còn lại 0 ngày 7 giờ 46 phút"
+      }
+    ]
+  },
+  "success": true
+}
